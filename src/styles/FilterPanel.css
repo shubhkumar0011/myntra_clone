@@ -1,0 +1,104 @@
+.filter-panel {
+  background-color: white;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 80px;
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.filter-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.clear-filters-btn {
+  background: none;
+  border: none;
+  color: #ff6b6b;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.clear-filters-btn:hover {
+  color: #e55555;
+}
+
+.filter-section {
+  margin-bottom: 20px;
+}
+
+.filter-title {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  padding: 12px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.filter-title:hover {
+  color: #ff6b6b;
+}
+
+.filter-options {
+  padding: 12px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.filter-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.filter-option input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  accent-color: #ff6b6b;
+}
+
+.filter-option span {
+  user-select: none;
+}
+
+.filter-option:hover span {
+  color: #ff6b6b;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .filter-panel {
+    top: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .filter-panel {
+    position: static;
+    margin-bottom: 20px;
+  }
+}

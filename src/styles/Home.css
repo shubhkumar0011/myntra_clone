@@ -1,0 +1,152 @@
+.home {
+  background-color: #f5f5f5;
+}
+
+.product-section {
+  background-color: white;
+  padding: 40px 0;
+  margin-bottom: 20px;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.section-header h2 {
+  margin: 0;
+}
+
+/* Brands Section */
+.brands-section {
+  background-color: white;
+  padding: 40px 0;
+  margin-bottom: 20px;
+}
+
+.brands-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.brand-item {
+  background-color: #f5f5f5;
+  border: 2px solid #ddd;
+  padding: 20px;
+  text-align: center;
+  border-radius: 4px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: #333;
+}
+
+.brand-item:hover {
+  border-color: #ff6b6b;
+  background-color: #fff5f5;
+  color: #ff6b6b;
+  transform: translateY(-2px);
+}
+
+/* Trending Section */
+.trending-section {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+}
+
+/* Deals Section */
+.deals-section {
+  background: linear-gradient(135deg, #fff8e8 0%, #fffef0 100%);
+}
+
+/* Promo Banner */
+.promo-banner {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff5252 100%);
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.promo-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.promo-content h2 {
+  font-size: 36px;
+  margin-bottom: 16px;
+  color: white;
+}
+
+.promo-content p {
+  font-size: 18px;
+  margin-bottom: 24px;
+  color: white;
+}
+
+.promo-btn {
+  background-color: white;
+  color: #ff6b6b;
+  padding: 12px 32px;
+  border-radius: 4px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.promo-btn:hover {
+  background-color: #f5f5f5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .product-section,
+  .brands-section {
+    padding: 30px 0;
+  }
+
+  .brands-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+  }
+
+  .promo-banner {
+    padding: 40px 20px;
+  }
+
+  .promo-content h2 {
+    font-size: 28px;
+  }
+
+  .promo-content p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .promo-content h2 {
+    font-size: 22px;
+  }
+
+  .promo-content p {
+    font-size: 14px;
+  }
+}
